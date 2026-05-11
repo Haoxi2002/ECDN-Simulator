@@ -1,0 +1,2562 @@
+[
+    {
+        "device_uuid": "092c7b75b1f36a63233be882ae89d3bc",
+        "unit_price": 112.69722013523666,
+        "bandwidth": 4500.0,
+        "isp": "ISP1",
+        "cost_method": "fixed",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "a3e402bebbe1437f91b2d47ea4b68ed6",
+        "unit_price": 112.69722013523666,
+        "bandwidth": 4797.48779296875,
+        "isp": "ISP1",
+        "cost_method": "fixed",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "cc129b3f8ec84ef2e141e95dce8e7619",
+        "unit_price": 172.80240420736288,
+        "bandwidth": 3072.0,
+        "isp": "ISP1",
+        "cost_method": "fixed",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "34a4c1e69b1991e152708cbfa4959b0a",
+        "unit_price": 187.82870022539444,
+        "bandwidth": 1000.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "ca668660085b1d1dd18c2fabe2daf656",
+        "unit_price": 187.82870022539444,
+        "bandwidth": 2700.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "ce433153663b764daf50d841f45eb7b1",
+        "unit_price": 187.82870022539444,
+        "bandwidth": 908.6324052810669,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "f2350af66dc88f6972be07f02681898b",
+        "unit_price": 187.82870022539444,
+        "bandwidth": 2000.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "55665ccd946fb6bc8d7d8d1d8c64a267",
+        "unit_price": 187.82870022539444,
+        "bandwidth": 1000.0,
+        "isp": "ISP1",
+        "cost_method": "night95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "7403491231b66798f7be28bd688d1e89",
+        "unit_price": 187.82870022539444,
+        "bandwidth": 9391.486548423767,
+        "isp": "ISP1",
+        "cost_method": "fixed",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "ebc771316d55e2042973242137ec7cf9",
+        "unit_price": 187.82870022539444,
+        "bandwidth": 1812.93368434906,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "61788d9b780634b70075986a07d442ac",
+        "unit_price": 191.58527422990232,
+        "bandwidth": 9388.468070030212,
+        "isp": "ISP1",
+        "cost_method": "fixed",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "950da316881b9f1d20ca24bfa010669e",
+        "unit_price": 199.0984222389181,
+        "bandwidth": 5000.0,
+        "isp": "ISP1",
+        "cost_method": "fixed",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "00dee015a63401534ddde3af964f864c",
+        "unit_price": 202.854996243426,
+        "bandwidth": 481.8598155975342,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "0268be00d12b008d491e91d237240205",
+        "unit_price": 202.854996243426,
+        "bandwidth": 3040.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "0374c4b7d0f40f5e07ba89f08a25fad5",
+        "unit_price": 202.854996243426,
+        "bandwidth": 1200.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "0618bb3b48db1db91bc0dd852ec18fcd",
+        "unit_price": 202.854996243426,
+        "bandwidth": 4992.628468513489,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "0cd9f6cdb9211907ceb94ed1add0b60c",
+        "unit_price": 202.854996243426,
+        "bandwidth": 1080.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "181d5dfdc6e208a6af5b6aeff9a79434",
+        "unit_price": 202.854996243426,
+        "bandwidth": 938.6038599014282,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "18c7eda56822b17c4b0aadb60c36ed4c",
+        "unit_price": 202.854996243426,
+        "bandwidth": 2240.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "1cda0e1d85fe648f2e4b8c995b855dea",
+        "unit_price": 202.854996243426,
+        "bandwidth": 9419.471346855164,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "1d6412886ce294f70e606cc8fc161061",
+        "unit_price": 202.854996243426,
+        "bandwidth": 6004.734117507935,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "1fdace5313eade7700ff92d1eedb59d5",
+        "unit_price": 202.854996243426,
+        "bandwidth": 9394.755957603455,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "29427c150c96052300fbbe28e76f1857",
+        "unit_price": 202.854996243426,
+        "bandwidth": 925.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "29a5fa50218224cfa19051c20f5e37fe",
+        "unit_price": 202.854996243426,
+        "bandwidth": 1402.7998123168945,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "2f3507e6a656f1d23b4cc4470239449a",
+        "unit_price": 202.854996243426,
+        "bandwidth": 6400.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "30b9647dd1c775f9c35b9333654b124f",
+        "unit_price": 202.854996243426,
+        "bandwidth": 1921.3951320648193,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "34b40ee4da7935233dd72cad9e072154",
+        "unit_price": 202.854996243426,
+        "bandwidth": 750.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "37763e65a81ce7f2d66a21e52cf3e0a3",
+        "unit_price": 202.854996243426,
+        "bandwidth": 1000.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "3815cffa6e34f86b80e2281b6fef2502",
+        "unit_price": 202.854996243426,
+        "bandwidth": 2000.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "3941e5bf1198a0fe1c8188f52b2fdb9d",
+        "unit_price": 202.854996243426,
+        "bandwidth": 500.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "3f96209e8eabb7dcaf6160cf0e357fbf",
+        "unit_price": 202.854996243426,
+        "bandwidth": 9398.205047607422,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "3fd18fe391663f45c540cc414cf21039",
+        "unit_price": 202.854996243426,
+        "bandwidth": 1500.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "4059200562374d4a0419b94094361317",
+        "unit_price": 202.854996243426,
+        "bandwidth": 9611.069501876831,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "4e23c1187ee4677390d29ef1dbcf8b7d",
+        "unit_price": 202.854996243426,
+        "bandwidth": 5700.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "4ee9359d052333a34a9da6bfb8d8be4b",
+        "unit_price": 202.854996243426,
+        "bandwidth": 6400.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "517100e3ea95fb9967843de30cee8420",
+        "unit_price": 202.854996243426,
+        "bandwidth": 5427.358395576477,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "53fd4a410306efef9d721dd587bbaf60",
+        "unit_price": 202.854996243426,
+        "bandwidth": 9398.060143470764,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "5c9383a2f9b74c0a02f789ca26b90747",
+        "unit_price": 202.854996243426,
+        "bandwidth": 558.011079788208,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "5ed2818da411f4600bf6494f439d3222",
+        "unit_price": 202.854996243426,
+        "bandwidth": 3000.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "64113025e9d2770ea0cc8ad1f471212e",
+        "unit_price": 202.854996243426,
+        "bandwidth": 840.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "65fdaf2c554b7f7374abcc2430ff33f6",
+        "unit_price": 202.854996243426,
+        "bandwidth": 6369.993894577026,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "6fbe870b166866aa67789c9b064b1067",
+        "unit_price": 202.854996243426,
+        "bandwidth": 1350.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "70d23e8701d54206c8ce79664c32ee9a",
+        "unit_price": 202.854996243426,
+        "bandwidth": 2110.4068145751953,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "75f1f7efdab94e253e963cf1a7b8ab50",
+        "unit_price": 202.854996243426,
+        "bandwidth": 5857.668148994446,
+        "isp": "ISP1",
+        "cost_method": "night95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "7941f433469fccfd010948b46f22d33c",
+        "unit_price": 202.854996243426,
+        "bandwidth": 2407.218665122986,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "7bc8ee4a8df91d5942c5e2c6541ff3d1",
+        "unit_price": 202.854996243426,
+        "bandwidth": 9401.01831626892,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "81e8cf4b453a4d5c984d6a132c817888",
+        "unit_price": 202.854996243426,
+        "bandwidth": 9399.16792011261,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "850f4720f306e5a7f988eab79eec4214",
+        "unit_price": 202.854996243426,
+        "bandwidth": 1000.0,
+        "isp": "ISP1",
+        "cost_method": "night95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "85b880a167512d53052f92bae1a94905",
+        "unit_price": 202.854996243426,
+        "bandwidth": 2064.0707836151123,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "868a81cca56da44f8a4d472026a267fd",
+        "unit_price": 202.854996243426,
+        "bandwidth": 1900.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "86d8724554f4e3049cb81d4583b64ff9",
+        "unit_price": 202.854996243426,
+        "bandwidth": 7114.314246177673,
+        "isp": "ISP1",
+        "cost_method": "night95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "88fb8a2de2e769a22eb3211c4040600c",
+        "unit_price": 202.854996243426,
+        "bandwidth": 9427.201840400696,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "8c0c2d433f04d8c88c4587f68dad1c76",
+        "unit_price": 202.854996243426,
+        "bandwidth": 3510.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "8d1daa5f75e979a971c607fb12b89847",
+        "unit_price": 202.854996243426,
+        "bandwidth": 9395.96912765503,
+        "isp": "ISP1",
+        "cost_method": "fixed",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "8e07a151f416790e3895b77ed22222ee",
+        "unit_price": 202.854996243426,
+        "bandwidth": 1890.553482055664,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "96cc59d3c7e8abf6ed17ac1226f903ba",
+        "unit_price": 202.854996243426,
+        "bandwidth": 6080.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "9727647ac0e64c4ecb8922c096d4ae7b",
+        "unit_price": 202.854996243426,
+        "bandwidth": 3600.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "973308709f9a2a5d5078cbd842242446",
+        "unit_price": 202.854996243426,
+        "bandwidth": 9133.037152290344,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "9eca451f4c67130bf7f6d9f9ea969792",
+        "unit_price": 202.854996243426,
+        "bandwidth": 1947.0109777450562,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "9f892d04cac5a1ce10be16bac33902bb",
+        "unit_price": 202.854996243426,
+        "bandwidth": 9391.950870513916,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "af9bf255473041ea663e0389a8c9ceb9",
+        "unit_price": 202.854996243426,
+        "bandwidth": 4120.541333198547,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "b256dde439653448b384ae4295fc8ca1",
+        "unit_price": 202.854996243426,
+        "bandwidth": 1400.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "bbc9a6a21abf0abe0516b6cfb914d88f",
+        "unit_price": 202.854996243426,
+        "bandwidth": 6080.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "c16fd49ba49ae8452c3f5953bfc58e86",
+        "unit_price": 202.854996243426,
+        "bandwidth": 916.505334854126,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "c1a0bb62f2ab577473ba69bb9e011be9",
+        "unit_price": 202.854996243426,
+        "bandwidth": 7052.56679725647,
+        "isp": "ISP1",
+        "cost_method": "night95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "c829ad65e982be46b774f1a5d36e72f1",
+        "unit_price": 202.854996243426,
+        "bandwidth": 1301.854380607605,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "cb98e9514ab71417112c00fd3ae48d86",
+        "unit_price": 202.854996243426,
+        "bandwidth": 7457.99601650238,
+        "isp": "ISP1",
+        "cost_method": "night95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "d376a95c7253c1b8c29563f48f9a320d",
+        "unit_price": 202.854996243426,
+        "bandwidth": 523.6260948181152,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "d4aba6ba1edb912245b9dd2dbdbdf1d2",
+        "unit_price": 202.854996243426,
+        "bandwidth": 2559.9288654327393,
+        "isp": "ISP1",
+        "cost_method": "night95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "d5b485aad4590672264256ffaf138366",
+        "unit_price": 202.854996243426,
+        "bandwidth": 920.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "d7e60bf93e25f6f3b387d5bc0fee5019",
+        "unit_price": 202.854996243426,
+        "bandwidth": 9400.956747055054,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "dd2ed37fe3736a0570399b868678b14c",
+        "unit_price": 202.854996243426,
+        "bandwidth": 872.5881433486938,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "dec2f528b92fe50d8dc96fd98e1ef06c",
+        "unit_price": 202.854996243426,
+        "bandwidth": 790.927059173584,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "e11d9e80070afb99e96da5e0acb216bd",
+        "unit_price": 202.854996243426,
+        "bandwidth": 1000.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "eade587703de98b67fc87b202ccdc46b",
+        "unit_price": 202.854996243426,
+        "bandwidth": 9398.0427942276,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "f4fdf300d234d125438993cd4dbcef66",
+        "unit_price": 202.854996243426,
+        "bandwidth": 2345.932101249695,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "f82a92a915818cf9964c736f85923de9",
+        "unit_price": 202.854996243426,
+        "bandwidth": 9402.715431213379,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "f9147c2f5c040cbce81cdf18bc746160",
+        "unit_price": 202.854996243426,
+        "bandwidth": 885.0143527984619,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "fed6333084de117642514e0887a7bcb3",
+        "unit_price": 202.854996243426,
+        "bandwidth": 6187.144529342651,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "1954798aad122604ee1611eee966d4ba",
+        "unit_price": 202.854996243426,
+        "bandwidth": 9391.680407524109,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "1e61bdf6004f974558f33dabb1240593",
+        "unit_price": 202.854996243426,
+        "bandwidth": 9390.617300987244,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "28967cd91f02a50ffcfee8462d9337ec",
+        "unit_price": 202.854996243426,
+        "bandwidth": 9396.030563354492,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "45d33e66671dee8ef39644d904c400d9",
+        "unit_price": 202.854996243426,
+        "bandwidth": 9391.26548576355,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "4b0e7323920ef8a3fc9ec604321eaa6a",
+        "unit_price": 202.854996243426,
+        "bandwidth": 9391.14619922638,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "4c111483ee4774debd9e631a33df07be",
+        "unit_price": 202.854996243426,
+        "bandwidth": 9394.809330940247,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "d01f1be5fc77cc0b7a7504b8c0724a1d",
+        "unit_price": 202.854996243426,
+        "bandwidth": 9419.321179389954,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "dedb6ba6a16a818d13bb0da72f110a78",
+        "unit_price": 202.854996243426,
+        "bandwidth": 9398.95022201538,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "0aa2451818deb854c9fe68c407d18158",
+        "unit_price": 202.854996243426,
+        "bandwidth": 9397.2972240448,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "150327aa623ebe3173a1101e2bb44477",
+        "unit_price": 202.854996243426,
+        "bandwidth": 2000.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "1d70e644eb3f7783182c61a9f1a40135",
+        "unit_price": 202.854996243426,
+        "bandwidth": 880.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "307b6815b4be521432037a6bf8d6d8e1",
+        "unit_price": 202.854996243426,
+        "bandwidth": 9389.412654876709,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "38ccf7954f28dff3c53c716102f7f62a",
+        "unit_price": 202.854996243426,
+        "bandwidth": 9385.664315223694,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "42f68d5e24e1dde6797a6937fabb2d36",
+        "unit_price": 202.854996243426,
+        "bandwidth": 2240.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "457af908a37f9459743769d218e4c48a",
+        "unit_price": 202.854996243426,
+        "bandwidth": 9388.714012145996,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "5cf5de06cb8e6ac5d7a8aca852dedc87",
+        "unit_price": 202.854996243426,
+        "bandwidth": 3770.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "5f3c47bbdc075caebefc094c99c67d9f",
+        "unit_price": 202.854996243426,
+        "bandwidth": 9400.935011863708,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "6ac53b83fb1d9a23f08bb94a4877ed42",
+        "unit_price": 202.854996243426,
+        "bandwidth": 9396.796774864197,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "6b2baea2f276eb628aaccfbeabe0fa06",
+        "unit_price": 202.854996243426,
+        "bandwidth": 3909.2643156051636,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "6b4be2fbc5965869540c50c44460c3ff",
+        "unit_price": 202.854996243426,
+        "bandwidth": 1589.6385440826416,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "8701058f659ef3b3d455b5d2a1c59f0f",
+        "unit_price": 202.854996243426,
+        "bandwidth": 4865.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "9723a83b42d685d851750f1fba3a9559",
+        "unit_price": 202.854996243426,
+        "bandwidth": 5807.40559387207,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "bfc0f2d368a22c8e090121de821a2f32",
+        "unit_price": 202.854996243426,
+        "bandwidth": 984.9173622131348,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "cda876899878e593678ca988de4847d7",
+        "unit_price": 202.854996243426,
+        "bandwidth": 2000.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "cdac923e046323fc8806f5fcb3c108db",
+        "unit_price": 202.854996243426,
+        "bandwidth": 9387.208225250244,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "4b142aa26cba23f0fccdc597e8f80b4d",
+        "unit_price": 206.61157024793388,
+        "bandwidth": 9387.955339431763,
+        "isp": "ISP1",
+        "cost_method": "fixed",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "cc7ebe19a2ac602d1188cc0bebe563a7",
+        "unit_price": 210.36814425244177,
+        "bandwidth": 5000.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "1f8697586bf0cc1ddbf6d394a1d447b5",
+        "unit_price": 217.88129226145756,
+        "bandwidth": 3626.607448577881,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "3f7244a2fd5e585b9eb3b031f40c51e2",
+        "unit_price": 217.88129226145756,
+        "bandwidth": 1850.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "3f878f047dd3d10ceab7e2efbbcd234d",
+        "unit_price": 217.88129226145756,
+        "bandwidth": 997.7347583770752,
+        "isp": "ISP1",
+        "cost_method": "night95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "4d5a2b24badf8a61a43c295197be9b0d",
+        "unit_price": 217.88129226145756,
+        "bandwidth": 1921.9429445266724,
+        "isp": "ISP1",
+        "cost_method": "night95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "6a11eac95502fc96fd5d60732788ecaa",
+        "unit_price": 217.88129226145756,
+        "bandwidth": 1199.0294523239136,
+        "isp": "ISP1",
+        "cost_method": "night95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "781d2df75313d6a98745c48d412bcce6",
+        "unit_price": 217.88129226145756,
+        "bandwidth": 1361.3394632339478,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "89341fb32cf74ef3258dc79baf6ef8d4",
+        "unit_price": 217.88129226145756,
+        "bandwidth": 1966.4940452575684,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "98adf477910726b5ddb9a59b0ff94962",
+        "unit_price": 217.88129226145756,
+        "bandwidth": 958.0882167816162,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "9b58cb10100abeb55cca5e5dc899db85",
+        "unit_price": 217.88129226145756,
+        "bandwidth": 1850.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "a5905dee5d708736befa9e2e9daf28ae",
+        "unit_price": 217.88129226145756,
+        "bandwidth": 1000.0,
+        "isp": "ISP1",
+        "cost_method": "night95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "a777bf83a8569d99c538d59c079fb3cc",
+        "unit_price": 217.88129226145756,
+        "bandwidth": 878.2705354690552,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "ded3fadc429cddef7fe2369b567c0b1a",
+        "unit_price": 217.88129226145756,
+        "bandwidth": 1907.925295829773,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "102ce7e31c3912c943e54aeb5fe5d106",
+        "unit_price": 217.88129226145756,
+        "bandwidth": 2730.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "136663356a4a865a88c7097c17caa734",
+        "unit_price": 217.88129226145756,
+        "bandwidth": 2000.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "a785139c86c54f235ac9c54c9caae8cf",
+        "unit_price": 217.88129226145756,
+        "bandwidth": 2213.786623954773,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "f3643aec2ab5ef379a5153d56e3e965e",
+        "unit_price": 217.88129226145756,
+        "bandwidth": 960.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "04bd968aeaa2174e1f1d06031663cf25",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 6000.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "05f20edd1e2cb1cc64846fb456f27c3b",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 5000.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "0651f5ce95232997194c83ec1f484912",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1750.0,
+        "isp": "ISP1",
+        "cost_method": "night95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "06a82956394eb74f02bfed8d5c40b783",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 500.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "06e75399b9484545a27f8ca5642a9035",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 2385.7372817993164,
+        "isp": "ISP1",
+        "cost_method": "night95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "098dca7b87b8ce911dcbb2cd4912859d",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 875.4337463378906,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "0ce48e797c4971657e33810a5e527494",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1946.4117860794067,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "12660befb54b23d9b031a1ec465ebb5a",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 2875.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "12a193e19acb904c5e7268d1cae6af0c",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 998.4487085342407,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "16cb5523c7aecd96861d2915c203f004",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 960.0491733551025,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "174f526ae2232b4d7c48c9c631d6cabd",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 267.36474227905273,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "17675b851ff4b7a7b75bf5bd451fbf6b",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1380.584734916687,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "1d9e5255963a464ebf515eb603ee4a9f",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 925.2428884506226,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "1e1b1e1095fecf3ebd468c70198287d1",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 5000.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "22a8486c9e5886ed43e47ea5b3639592",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 4096.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "232399116f110b1446d808b259ad98b7",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 2649.5374479293823,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "23bab43ea336dac3820b2d668c462f15",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 879.1693687438965,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "2a754c4cc3c42639ac324953198e7bd4",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 880.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "2c05127edd8788e7e135a5beff859d6e",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 5600.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "2ea07c4032a853e22a89e837284ad0d5",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 4005.9704914093018,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "30663fd5ed633b8b943e9009538c59dc",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 2600.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "33ce4e9a2d470cd15c50f70116326350",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 919.9931592941284,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "36bc11d859a45873d2dcaa061a114eb7",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 500.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "3f4f494f7b8f490f270ea60de22098c0",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 2561.6962909698486,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "417e39f65b730a0913898b062bae0547",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1459.7526206970215,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "450f667706bead7802473a65004cac13",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1100.1367626190186,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "491e4c0174e958fe3956f4f299bfba18",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 4950.947550773621,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "4e297aed5d34e1d294667b4c8407e561",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1160.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "4fea6318b5e935d1eb50ae10ccd43564",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1167.6468563079834,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "52855cf9ad82737658e78eb177833b87",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 903.8791007995605,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "53ddfa32ad2b0111a6fb43fb182a989a",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 926.0006866455078,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "5f7ad7970d1abf56533ecd2f200897b8",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1350.0,
+        "isp": "ISP1",
+        "cost_method": "night95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "661b7c23df88561870d12c8985de5e3e",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 4994.416895866394,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "68fb81e13e40ab02a77b068f58c668cb",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 6000.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "7565528415f752fb56299cf08fde0b34",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 880.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "77ff65ae4672f1fdd0373de4bfd0e855",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 984.8351631164551,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "78459e0c31f22e1062114a18e925a10b",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1120.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "7c6f85e6eec5842e499d1e02f082bc10",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 9397.51199054718,
+        "isp": "ISP1",
+        "cost_method": "night95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "7dcb67ac5a4d49bef58aca609cc86bea",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 958.978367805481,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "876b930b68ebfa6f63ba4d4196abce7f",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1180.7420482635498,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "885261775cbc2d4dc4122989c2df3c2a",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 750.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "8897356faf1bf5923a5ad3e519e0164d",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 6000.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "9baec5ce1ad147731eab702971f62de8",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 4000.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "a5914b1bce354f6318ffcd4bd08e5b33",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 951.8501834869385,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "aad96ed1600abeb6edb8c4bca72d56e7",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1000.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "aba8215f09884184f4262f41f26a5c51",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1000.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "acf69cc09b562e4bb2a1622ca6e2826d",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1112.8849439620972,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "b2d234f65173e2d58ade40dc5ac6f8f7",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 4011.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "b866e214f9bb361f63debc80a1833c4e",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 984.5985975265503,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "cc8ceb76baa3468ea22e6ead05025150",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 8235.358512878418,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "da8afdba5a9fd3a57d9e51aa40f65a9a",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1000.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "e494564f2831f6431b6337346bdbbf13",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1539.2496633529663,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "e5b1865c7631b1e50d143edd3aa45d22",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1500.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "ed5a51e08cdd9c877e6a0e73da653c70",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 2135.57474899292,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "efbd7e3042c36bf0a38ce51c5a068dda",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 3177.6709423065186,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "f013e73d172c4bceb544f8489b34efce",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 9401.119138717651,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "f09bf67a9c58cb17119c40f3b943cb86",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 4977.781397819519,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "f9f5b92089aedfa290e8bd516ce5445f",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1200.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "03d02aa004d838ed1e9e13a74b62248c",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1056.290231704712,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "291a0ad884321670e172a2669114e087",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 9500.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "3dc8c844330a698fda3142ff47441275",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 9392.780421257019,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "45416689e14366e66f7114e13a7c5a72",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 9438.422366142273,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "45fee3c56ab0b3ad542f3421696a5957",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 9408.969340324402,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "467234c01a6f941ab6253ad0596c48ec",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 9426.888710975647,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "60caf3f2a3f699fa49fd9e631a02076d",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 4.004646301269531,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "6cde3c3e9b25520e4152b5723fa1b325",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 9396.480785369873,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "7c88c039215e7bfa6c87b6aa60273deb",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 4.832618713378906,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "a55e2bf5c6a85994d63526e77c1f30ba",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 9399.789413452148,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "a7af046182ee89b90dbca23e6976f441",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 9700.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "b65ad01f83a88145772e9bf8e7dbce29",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 9387.704997062683,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "b7e77c11e63309b759eba0236c60f960",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 9397.896830558777,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "bab9c594ddda68424109f52c0a25492e",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 4.2214460372924805,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "c3a295ed9e2b443b8fb69d4a4441de61",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 9425.648530960083,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "c4bdb93ba0e8c63f1aea6caef8b2dcc2",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 9500.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "c7841e68b7e21edb042020f89869401e",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 9900.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "cde24b38e2982c373d3feaa3285e13d5",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 3.949618339538574,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "fb1b26c433b6a45d94cf6f81b8b932b0",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 2640.0,
+        "isp": "ISP1",
+        "cost_method": "night95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "07f253e72ecf043d4539a1754617bc82",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 960.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "08d9d700904468920230039abb446c66",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 9110.391613960266,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "0ac0b07ca0ed47d99c7cc01334eb1de6",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 3892.084878921509,
+        "isp": "ISP1",
+        "cost_method": "night95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "0e6ecfdb2c4f793456ebc3fa4b1993df",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 900.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "106d3a2576b390416cbe7e376cccd379",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1249.2225141525269,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "216d5c8ea45f8caf4c9669494d00b35b",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1924.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "2e98881fd8c62618d00826808f0d7d43",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 2207.18284034729,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "3275235c7366ad51fc07d81957860585",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1200.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "4adc9969af7b03ab6dd5e1eff1145bb1",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1500.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "57ce9bb07d4b7807351dc3b098408546",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 5000.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "5a565f9dab2bf4b4ebd233883cc9837b",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 2583.8999996185303,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "607626e2d076250756053eeb731cd6af",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1026.035415649414,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "62fd59b342c3b85a815df73ec44741a1",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1550.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "653bd169e0573a68ee1e800b5830417e",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1760.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "682df15c2ecfca3164ca2cedc1cbaf53",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 2227.4169311523438,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "70399202b71044e16a02bd3c0a65f566",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 2800.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "7b1a7f5220ef0315399e7eb2145b0afa",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 3000.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "7f01b0fa66fe5f45eaa80eefc6a47a14",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 3495.998899459839,
+        "isp": "ISP1",
+        "cost_method": "night95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "823662d6790b3b033fd989c37947cde2",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 3528.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "8515731c7e0e687dd0c62b5389d6ee51",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 900.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "851d662789af1bbed647efa196de6ef0",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1584.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "89ffe56b9251e7eb013cf5a48838458e",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 800.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "8bec26ee010256eb776894f2b02a7366",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 2604.28759765625,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "95458a01cbf68099f0a2e1e87b670a0a",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1143.032127380371,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "96fcc948e25dde871187939c16c02b86",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1620.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "9e5bdf90e5b42817434791340d66a1f8",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 800.0,
+        "isp": "ISP1",
+        "cost_method": "night95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "b4f7f62a7ea53b4f2bce1f974dfa32e4",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 3840.0,
+        "isp": "ISP1",
+        "cost_method": "night95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "b5feacb63e1a8f5b740de63c630e7aea",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1200.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "b9cd550bb260331d6f533782c89c3038",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1140.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "bc05e1aa0effcbaa0e674c1ee98e8cf8",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1191.048204421997,
+        "isp": "ISP1",
+        "cost_method": "night95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "bd033f811d2043ea16e6aedf794e1999",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1494.3924856185913,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "be6d12200f6aea01a0f378fde66661f0",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 920.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "c05819004667ad13716a0e1d17fd0ad7",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 2100.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "c1d8693e25201d2cbe1c14b7ad3d3631",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1550.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "c4a4553176c641ae333ffbe508eb6274",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 948.2958526611328,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "c7761b8cbc7653ed7666b9c016041b6f",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 2000.0,
+        "isp": "ISP1",
+        "cost_method": "night95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "d21f79a56aa6fbe256a6f34772df1928",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 2260.6901473999023,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "dbd59a6e96bede19efa6b3b57e732af3",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 2050.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "dbdef9ca8d8587facf28ddfd8f855b57",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 9122.356266975403,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "deb560e27760c44f2668a52b11ac4f41",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1200.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "e1c6dda080b17e577cd223b0186e94c6",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1200.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "e35dfb6321a59f3aab9f04f91fead328",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1200.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "e6e00604a2c606d5b42ab324d0648279",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1800.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "eda1b8f9417f143d829488615772e08e",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 999.4587240219116,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "edd894c9953825ca9db6df1b22c0cfad",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 9121.172459602356,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "f1ae7d2a8311ab6435e4d253f5ab93bf",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1248.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "f3dff7893cffcac6622261d19f2f8b0f",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1960.0,
+        "isp": "ISP1",
+        "cost_method": "night95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "fb7533580571e9906e27e5408468e24a",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1800.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "fc4d3e988e9cf39f17beaacaa53dc0ac",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1738.5355138778687,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "6a89fbb212a48a18e2763894923e4872",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 4890.650314331055,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "6ac53db704a7d157319e9d2bbc9f87cb",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 4542.228682518005,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "8c414625098ccc07ab263d8a35e1e847",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 9415.847584724426,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "9503c62dfd30c0568785f50d963e65f4",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 9417.570410728455,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "ae393bb42f8ed1ff2eefdf4b86823b24",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 5000.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "af75afdd1249b59712728e03d0245139",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 4976.565999984741,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "c64fbe7c695635c8ff95cd92c111fa9e",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 4879.979501724243,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "f1057bb2addab5d1839f7cb1f43af5f1",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 5000.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "165edf4d8c234985735ed72ae225e51b",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1815.5837697982788,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "568f60b08638db0477377d708d391759",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 3000.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "701d7746f4bb31cd7a77d80afede1b56",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1755.3517475128174,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "735ab86cc9e39cb6a403de4d5602acb1",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1937.0175094604492,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "7c3155a2728342dcbc2bdb79107227fe",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 2000.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "80377c97a1a5aa8f1fb7914cbaef4382",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 2852.8106956481934,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "9cedef5197f181b6dc89dc044de42cfa",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1560.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "fe009a26aeca2ee4cc3d6587bc9bb88e",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 853.0975027084351,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "1568d5bb814d834b9952b60485c53631",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1800.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "69f9a618f424b3c3a0cbc0101db9a2f0",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 1440.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "7e0eb366dcfade8185770d60944b30cc",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 2000.0,
+        "isp": "ISP1",
+        "cost_method": "night95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "a86da28edce4482833979dcb63c16746",
+        "unit_price": 225.39444027047327,
+        "bandwidth": 924.2191429138184,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "39998201e1c6936f461c6212b89d2f72",
+        "unit_price": 232.9075882794891,
+        "bandwidth": 9395.574370384216,
+        "isp": "ISP1",
+        "cost_method": "fixed",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "0965848dd4559408cb73ab7211be9d62",
+        "unit_price": 240.42073628850488,
+        "bandwidth": 2921.9748764038086,
+        "isp": "ISP1",
+        "cost_method": "night95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "0e30fc40b2a0eb1e03f958775f883b6b",
+        "unit_price": 240.42073628850488,
+        "bandwidth": 500.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "3b71f193b4c722e1a633c43962255362",
+        "unit_price": 240.42073628850488,
+        "bandwidth": 2320.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "5f5eaaa4641bc608099a9cbb21a78f7f",
+        "unit_price": 240.42073628850488,
+        "bandwidth": 1156.6789560317993,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "7239f3245c9fc8630048f9bd84aa1c98",
+        "unit_price": 240.42073628850488,
+        "bandwidth": 2000.0,
+        "isp": "ISP1",
+        "cost_method": "night95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "72877e1ff561eb7410f25433bbf3b0ab",
+        "unit_price": 240.42073628850488,
+        "bandwidth": 982.0153551101685,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "86c51216d44aabdf3259f9a0c220be19",
+        "unit_price": 240.42073628850488,
+        "bandwidth": 1959.2408466339111,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "8886c09979ce929f0e8c5d6a6c30bb74",
+        "unit_price": 240.42073628850488,
+        "bandwidth": 990.0493698120117,
+        "isp": "ISP1",
+        "cost_method": "night95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "93aa11604f344f86595cb398cbf96eda",
+        "unit_price": 240.42073628850488,
+        "bandwidth": 900.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "9ee3fed1ec591d0911a6811ff1eaf55b",
+        "unit_price": 240.42073628850488,
+        "bandwidth": 3600.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "db721868df12a255df53ad642f9f1ac5",
+        "unit_price": 240.42073628850488,
+        "bandwidth": 1910.734850883484,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "121a9f5141da150fb0569e27a6aaf143",
+        "unit_price": 240.42073628850488,
+        "bandwidth": 1477.9208326339722,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "2aeb43f34c6a6b8b97667b1eeae39a5a",
+        "unit_price": 240.42073628850488,
+        "bandwidth": 1066.645408630371,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "5e94c701136116c1933a6adc44379fcd",
+        "unit_price": 240.42073628850488,
+        "bandwidth": 1500.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "25f5b5188337ab775d71018dc93e6b45",
+        "unit_price": 240.42073628850488,
+        "bandwidth": 1000.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "8358a6be3c50e0a07a6bfcda4de9cba7",
+        "unit_price": 240.42073628850488,
+        "bandwidth": 3550.675712585449,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "b81341c629f80b79813920c7b0ce1cd1",
+        "unit_price": 240.42073628850488,
+        "bandwidth": 1598.6054697036743,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "c698acf87e093242481000c9865ed470",
+        "unit_price": 240.42073628850488,
+        "bandwidth": 1909.909984588623,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "fd78c9f4c3b71cad6ad63c647641c0b8",
+        "unit_price": 247.93388429752065,
+        "bandwidth": 5120.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "4e3ae1efe6d973bf3b589ed913d4500a",
+        "unit_price": 255.44703230653644,
+        "bandwidth": 2000.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "7515a1c99f7141f7a1a5e227aa84b4b6",
+        "unit_price": 262.9601803155522,
+        "bandwidth": 1500.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "3361c52d79049cb7f61b5c0d6a8bd901",
+        "unit_price": 262.9601803155522,
+        "bandwidth": 5000.0,
+        "isp": "ISP1",
+        "cost_method": "monthly95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "501eabd7005d7b87f230db32bd941851",
+        "unit_price": 262.9601803155522,
+        "bandwidth": 4592.0302476882935,
+        "isp": "ISP1",
+        "cost_method": "monthly95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "5f8e039d2066bca80d7015d1a5f2d354",
+        "unit_price": 262.9601803155522,
+        "bandwidth": 5000.0,
+        "isp": "ISP1",
+        "cost_method": "monthly95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "6ae6f464b121772b72b5db64b9573179",
+        "unit_price": 262.9601803155522,
+        "bandwidth": 9412.365775108337,
+        "isp": "ISP1",
+        "cost_method": "monthly95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "72388aa6357c29f9a142bde769ed6d0c",
+        "unit_price": 262.9601803155522,
+        "bandwidth": 5000.0,
+        "isp": "ISP1",
+        "cost_method": "monthly95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "78fd99eacfe0bad80205a15a0f6a1409",
+        "unit_price": 262.9601803155522,
+        "bandwidth": 9390.566690444946,
+        "isp": "ISP1",
+        "cost_method": "monthly95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "8dea45dd5aa014d2ac3e267fb7e9de57",
+        "unit_price": 262.9601803155522,
+        "bandwidth": 9389.498741149902,
+        "isp": "ISP1",
+        "cost_method": "monthly95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "b8f1477868a9a417f8bc004012ad4661",
+        "unit_price": 262.9601803155522,
+        "bandwidth": 5000.0,
+        "isp": "ISP1",
+        "cost_method": "monthly95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "bb33bfff42b21a7a5dd3577ad22b4388",
+        "unit_price": 262.9601803155522,
+        "bandwidth": 5000.0,
+        "isp": "ISP1",
+        "cost_method": "monthly95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "f72976e92c846285ba7f4bad7980ed70",
+        "unit_price": 262.9601803155522,
+        "bandwidth": 9843.18510055542,
+        "isp": "ISP1",
+        "cost_method": "monthly95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "62b01ffffdba23448c3a63dcb5009ebf",
+        "unit_price": 270.473328324568,
+        "bandwidth": 426.55584239959717,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "6ca22a6aef6d9c57e76739c7ee330c01",
+        "unit_price": 270.473328324568,
+        "bandwidth": 1903.590838432312,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "882573eea6ea709dff16570051ce7bf5",
+        "unit_price": 270.473328324568,
+        "bandwidth": 1320.0,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "c55a1f7a0a5178669c07ea4afcecacfa",
+        "unit_price": 270.473328324568,
+        "bandwidth": 629.8026361465454,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "c8fbf6647c450d3ecb460f34e7ddea0d",
+        "unit_price": 270.473328324568,
+        "bandwidth": 1054.613486289978,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "dde0001850fc958388cbd282951a626f",
+        "unit_price": 270.473328324568,
+        "bandwidth": 923.0235748291016,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "f81ad972a7b5ec20a8b8f872df8de4cd",
+        "unit_price": 270.473328324568,
+        "bandwidth": 1305.6664571762085,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "fc45c51095827546d18c160d3a12e994",
+        "unit_price": 270.473328324568,
+        "bandwidth": 1832.300705909729,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "fece4f9229de79e651647ea4d692a991",
+        "unit_price": 270.473328324568,
+        "bandwidth": 3929.8597087860107,
+        "isp": "ISP1",
+        "cost_method": "type95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "098c0dfcc9c290679c48d22f36c147d2",
+        "unit_price": 330.5785123966942,
+        "bandwidth": 4700.0,
+        "isp": "ISP1",
+        "cost_method": "monthly95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "2c89d9eb0ac47d82fdba72d04a328a97",
+        "unit_price": 330.5785123966942,
+        "bandwidth": 4601.482082366943,
+        "isp": "ISP1",
+        "cost_method": "monthly95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "341227d868498c829f9bd93b7a5270ae",
+        "unit_price": 330.5785123966942,
+        "bandwidth": 4700.0,
+        "isp": "ISP1",
+        "cost_method": "monthly95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "41a9cb751f424b983e338185737017ee",
+        "unit_price": 330.5785123966942,
+        "bandwidth": 4700.0,
+        "isp": "ISP1",
+        "cost_method": "monthly95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "5171844e1cf23bf6f42e88e03636d5cc",
+        "unit_price": 330.5785123966942,
+        "bandwidth": 4700.0,
+        "isp": "ISP1",
+        "cost_method": "monthly95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "5e84637ffc61974a6af37320a0497ce3",
+        "unit_price": 330.5785123966942,
+        "bandwidth": 4700.0,
+        "isp": "ISP1",
+        "cost_method": "monthly95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "61c5a842cb24bc652e7b1eb582fe1b4c",
+        "unit_price": 330.5785123966942,
+        "bandwidth": 4700.0,
+        "isp": "ISP1",
+        "cost_method": "monthly95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "91d2544ded41401208c133bb78f0c82a",
+        "unit_price": 330.5785123966942,
+        "bandwidth": 4700.0,
+        "isp": "ISP1",
+        "cost_method": "monthly95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "ed4f2de7328a04f7f550c56096cf5a93",
+        "unit_price": 330.5785123966942,
+        "bandwidth": 4700.0,
+        "isp": "ISP1",
+        "cost_method": "monthly95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "f79c4e87d29df49d66bcb7d0f2d85eb7",
+        "unit_price": 330.5785123966942,
+        "bandwidth": 4700.0,
+        "isp": "ISP1",
+        "cost_method": "monthly95",
+        "cache": 5096
+    },
+    {
+        "device_uuid": "ffb1fd7d2bb6ba4ca7c1136bda30259b",
+        "unit_price": 330.5785123966942,
+        "bandwidth": 4700.0,
+        "isp": "ISP1",
+        "cost_method": "monthly95",
+        "cache": 5096
+    }
+]
