@@ -43,7 +43,6 @@ ecdn/
   - `tqdm`: 进度条显示
   - `flask`: Web服务框架
   - `xxhash`: 高性能哈希算法
-  - `matplotlib`: 数据可视化
 
 ## 📦 安装说明
 
@@ -56,7 +55,7 @@ ecdn/
 
 1. **克隆项目**
 ```bash
-git clone https://github.com/Haoxi2002/ECDN.git
+git clone https://github.com/Haoxi2002/ECDN-Simulator.git
 cd ecdn
 ```
 
